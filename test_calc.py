@@ -1,0 +1,17 @@
+import unittest
+import calc
+
+class TestCalc(unittest.TestCase):
+    def test_add(self):
+        self.assertEqual(calc.add(2, 2), 4)
+        self.assertEqual(calc.add(-1, 1), 0)
+        self.assertEqual(calc.add(-1,-1),-2)
+    
+    def test_subtract(self):
+        self.assertEqual(calc.subtract(2, 2), 0)
+        self.assertEqual(calc.subtract(-1, 1), -2)
+        self.assertEqual(calc.subtract(-1,-1),0)
+
+if __name__ == '__main__':
+    unittest.main()
+
